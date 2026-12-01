@@ -6,7 +6,7 @@ import { generateFixedEncounterRewards, generateQuestRewards } from "./dungeon.j
 import type { GeneratedWorldEncounter } from "./world.js";
 
 export const TOURNAMENT_ROUND_COUNT = 4;
-export const TOURNAMENT_COOLDOWN_SECONDS = 86_400;
+export const TOURNAMENT_COOLDOWN_SECONDS = 5;
 
 export type TournamentStatus = 0 | 1 | 2;
 /** Terminal disposition of one Tournament battle. Escape is not a defeat: the source
